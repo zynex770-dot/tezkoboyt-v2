@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -7,123 +8,128 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{
-  background:#090711;
-  color:white;
-  font-family:Arial,sans-serif;
-  min-height:100vh;
+ background:#080711;color:white;
+ font-family:Arial,sans-serif;
+ min-height:100vh;padding:22px 16px 100px;
+ background-image:radial-gradient(ellipse at 50% 0%,#45207855,transparent 55%);
 }
-header{
-  padding:22px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  border-bottom:1px solid #292039;
-}
-.logo{
-  font-size:25px;
-  font-weight:900;
-  color:#bd75ff;
-  letter-spacing:1px;
-}
-.profile{
-  background:#21152f;
-  padding:10px 15px;
-  border-radius:12px;
-}
-main{padding:22px;max-width:650px;margin:auto}
-.welcome{
-  margin-top:25px;
-  padding:25px;
-  border-radius:22px;
-  background:linear-gradient(135deg,#35105b,#171027);
-  border:1px solid #7541a5;
-}
-.welcome h1{font-size:27px;margin-bottom:12px}
-.welcome p{color:#d5c6e7;line-height:1.5}
+.app{max-width:460px;margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;margin:12px 0 30px}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span{color:#a66bff}
+.avatar{width:43px;height:43px;border-radius:15px;background:linear-gradient(135deg,#762cff,#c15cff);display:grid;place-items:center;font-size:21px}
+.tag{color:#a98bcf;font-size:11px;letter-spacing:3px;margin-bottom:9px}
+h1{font-size:29px;line-height:1.2;margin-bottom:8px}
+.sub{color:#928ba5;font-size:13px;line-height:1.6}
 .balance{
-  margin-top:20px;
-  padding:22px;
-  border-radius:18px;
-  background:#171322;
-  border:1px solid #38264e;
+ margin:25px 0;padding:24px;border-radius:25px;
+ background:linear-gradient(125deg,#6326bc,#32126c 65%,#20103e);
+ border:1px solid #a66bff55;position:relative;overflow:hidden;
+ box-shadow:0 12px 45px #782aff25;
 }
-.balance small{color:#aaa}
-.coins{font-size:32px;color:#c58aff;margin-top:9px;font-weight:bold}
-.section-title{margin:28px 0 15px}
-.tasks{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:12px;
+.balance:after{content:"🪙";position:absolute;right:22px;top:25px;font-size:62px;opacity:.18}
+.balance small{color:#e0caff;letter-spacing:2px;font-size:11px}
+.amount{font-size:39px;font-weight:900;margin-top:12px}
+.amount span{font-size:14px;color:#e3caff}
+.section{font-size:18px;font-weight:800;margin:28px 0 15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.card{
+ background:linear-gradient(145deg,#191426,#100d1b);
+ border:1px solid #30243f;border-radius:21px;
+ padding:19px 15px;min-height:150px;
+ transition:.25s;cursor:pointer;
 }
-.task{
-  background:#171322;
-  border:1px solid #38264e;
-  padding:20px 12px;
-  border-radius:17px;
-  transition:.25s;
+.card:active{transform:scale(.96)}
+.card:hover{border-color:#9855ef;box-shadow:0 0 25px #8a35ff20}
+.emoji{font-size:27px;margin-bottom:17px}
+.card h3{font-size:15px;margin-bottom:7px}
+.card p{font-size:11px;color:#928ba5;line-height:1.5}
+.wide{
+ margin-top:14px;padding:19px;border-radius:20px;
+ background:linear-gradient(100deg,#25133f,#171020);
+ border:1px solid #59358a;display:flex;align-items:center;gap:15px;
+ cursor:pointer;
 }
-.task:hover{
-  transform:translateY(-4px);
-  border-color:#bd75ff;
+.wide .emoji{margin:0}
+.wide p{font-size:11px;color:#9990aa;margin-top:5px}
+.bottom{
+ position:fixed;bottom:0;left:0;right:0;
+ background:#100c1aee;backdrop-filter:blur(15px);
+ border-top:1px solid #30233d;padding:13px 10px 20px;
+ display:flex;justify-content:center;gap:0;
 }
-.task span{font-size:27px}
-.task h3{font-size:15px;margin-top:12px}
-.task p{font-size:12px;color:#aaa;margin-top:7px}
-button{
-  border:0;
-  background:linear-gradient(90deg,#8739d4,#bd75ff);
-  color:white;
-  padding:13px;
-  border-radius:12px;
-  font-weight:bold;
-  cursor:pointer;
-}
-footer{
-  text-align:center;
-  padding:35px 10px;
-  color:#777;
-  font-size:12px;
-}
+.nav{width:25%;text-align:center;color:#898197;font-size:10px;cursor:pointer}
+.nav span{display:block;font-size:20px;margin-bottom:5px}
+.nav.active{color:#b77cff}
+footer{text-align:center;color:#625b70;font-size:10px;margin-top:35px}
 </style>
 </head>
 <body>
+<div class="app">
 <header>
-  <div class="logo">TEZKOBOYT</div>
-  <div class="profile">👤 Профиль</div>
+ <div class="logo">TEZ<span>KOBOYT</span></div>
+ <div class="avatar">⚡</div>
 </header>
-<main>
-  <section class="welcome">
-    <h1>Добро пожаловать! 👋</h1>
-    <p>Выполняй задания, получай монеты и используй их для продвижения.</p>
-  </section>
-  <section class="balance">
-    <small>ВАШ БАЛАНС</small>
-    <div class="coins">🪙 0 COINS</div>
-  </section>
-  <h2 class="section-title">Зарабатывай монеты</h2>
-  <section class="tasks">
-    <div class="task">
-      <span>📺</span>
-      <h3>Смотреть рекламу</h3>
-      <p>Получай монеты за просмотр</p>
-    </div>
-    <div class="task">
-      <span>📢</span>
-      <h3>Подписки</h3>
-      <p>Выполняй рекламные задания</p>
-    </div>
-    <div class="task">
-      <span>❤️</span>
-      <h3>Социальные сети</h3>
-      <p>Участвуй в кампаниях</p>
-    </div>
-    <div class="task">
-      <span>⭐</span>
-      <h3>Telegram Stars</h3>
-      <p>Раздел Telegram Stars</p>
-    </div>
-  </section>
-</main>
-<footer>TEZKOBOYT © 2026 — Все права защищены</footer>
+
+<div class="tag">ВАША ПЛАТФОРМА НАГРАД</div>
+<h1>Зарабатывай.<br><span style="color:#b77cff">Развивайся.</span></h1>
+<p class="sub">Выполняй задания, получай монеты и открывай новые возможности.</p>
+
+<div class="balance">
+ <small>ВАШ БАЛАНС</small>
+ <div class="amount">0 <span>COINS</span></div>
+</div>
+
+<div class="section">Выбери активность</div>
+<div class="grid">
+ <div class="card" onclick="notice('Реклама скоро появится')">
+  <div class="emoji">📺</div>
+  <h3>Реклама</h3>
+  <p>Смотри рекламные материалы и узнавай о предложениях</p>
+ </div>
+ <div class="card" onclick="notice('Задания скоро появятся')">
+  <div class="emoji">📢</div>
+  <h3>Задания</h3>
+  <p>Выполняй доступные задания партнёров</p>
+ </div>
+ <div class="card" onclick="notice('Кампании скоро появятся')">
+  <div class="emoji">💜</div>
+  <h3>Кампании</h3>
+  <p>Участвуй в рекламных кампаниях</p>
+ </div>
+ <div class="card" onclick="notice('Раздел Stars скоро появится')">
+  <div class="emoji">⭐</div>
+  <h3>Telegram Stars</h3>
+  <p>Информация о доступных наградах</p>
+ </div>
+</div>
+
+<div class="section">Твой аккаунт</div>
+<div class="wide" onclick="notice('Профиль скоро появится')">
+ <div class="emoji">👤</div>
+ <div><h3>Мой профиль</h3><p>Баланс, история и достижения</p></div>
+ <div style="margin-left:auto;color:#a66bff">❯</div>
+</div>
+<div class="wide" onclick="notice('Реферальная система скоро появится')">
+ <div class="emoji">👥</div>
+ <div><h3>Пригласить друзей</h3><p>Реферальная программа</p></div>
+ <div style="margin-left:auto;color:#a66bff">❯</div>
+</div>
+
+<footer>TEZKOBOYT © 2026 · ВСЕ ПРАВА ЗАЩИЩЕНЫ</footer>
+</div>
+
+<div class="bottom">
+ <div class="nav active" onclick="notice('Главная')"><span>⌂</span>Главная</div>
+ <div class="nav" onclick="notice('Задания скоро появятся')"><span>⚡</span>Задания</div>
+ <div class="nav" onclick="notice('Награды скоро появятся')"><span>🎁</span>Награды</div>
+ <div class="nav" onclick="notice('Профиль скоро появится')"><span>👤</span>Профиль</div>
+</div>
+
+<script>
+function notice(message){
+ alert(message);
+}
+</script>
 </body>
 </html>
