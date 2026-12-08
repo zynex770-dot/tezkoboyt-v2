@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TEZKOBOYT</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:#090711;
+  color:white;
+  font-family:Arial,sans-serif;
+  min-height:100vh;
+}
+header{
+  padding:22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #292039;
+}
+.logo{
+  font-size:25px;
+  font-weight:900;
+  color:#bd75ff;
+  letter-spacing:1px;
+}
+.profile{
+  background:#21152f;
+  padding:10px 15px;
+  border-radius:12px;
+}
+main{padding:22px;max-width:650px;margin:auto}
+.welcome{
+  margin-top:25px;
+  padding:25px;
+  border-radius:22px;
+  background:linear-gradient(135deg,#35105b,#171027);
+  border:1px solid #7541a5;
+}
+.welcome h1{font-size:27px;margin-bottom:12px}
+.welcome p{color:#d5c6e7;line-height:1.5}
+.balance{
+  margin-top:20px;
+  padding:22px;
+  border-radius:18px;
+  background:#171322;
+  border:1px solid #38264e;
+}
+.balance small{color:#aaa}
+.coins{font-size:32px;color:#c58aff;margin-top:9px;font-weight:bold}
+.section-title{margin:28px 0 15px}
+.tasks{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+.task{
+  background:#171322;
+  border:1px solid #38264e;
+  padding:20px 12px;
+  border-radius:17px;
+  transition:.25s;
+}
+.task:hover{
+  transform:translateY(-4px);
+  border-color:#bd75ff;
+}
+.task span{font-size:27px}
+.task h3{font-size:15px;margin-top:12px}
+.task p{font-size:12px;color:#aaa;margin-top:7px}
+button{
+  border:0;
+  background:linear-gradient(90deg,#8739d4,#bd75ff);
+  color:white;
+  padding:13px;
+  border-radius:12px;
+  font-weight:bold;
+  cursor:pointer;
+}
+footer{
+  text-align:center;
+  padding:35px 10px;
+  color:#777;
+  font-size:12px;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">TEZKOBOYT</div>
+  <div class="profile">👤 Профиль</div>
+</header>
+<main>
+  <section class="welcome">
+    <h1>Добро пожаловать! 👋</h1>
+    <p>Выполняй задания, получай монеты и используй их для продвижения.</p>
+  </section>
+  <section class="balance">
+    <small>ВАШ БАЛАНС</small>
+    <div class="coins">🪙 0 COINS</div>
+  </section>
+  <h2 class="section-title">Зарабатывай монеты</h2>
+  <section class="tasks">
+    <div class="task">
+      <span>📺</span>
+      <h3>Смотреть рекламу</h3>
+      <p>Получай монеты за просмотр</p>
+    </div>
+    <div class="task">
+      <span>📢</span>
+      <h3>Подписки</h3>
+      <p>Выполняй рекламные задания</p>
+    </div>
+    <div class="task">
+      <span>❤️</span>
+      <h3>Социальные сети</h3>
+      <p>Участвуй в кампаниях</p>
+    </div>
+    <div class="task">
+      <span>⭐</span>
+      <h3>Telegram Stars</h3>
+      <p>Раздел Telegram Stars</p>
+    </div>
+  </section>
+</main>
+<footer>TEZKOBOYT © 2026 — Все права защищены</footer>
+</body>
+</html>
